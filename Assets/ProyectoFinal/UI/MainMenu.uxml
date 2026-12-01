@@ -1,0 +1,30 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="MainMenu.uss" />
+    <ui:VisualElement name="root" class="root" picking-mode="Ignore">
+        <ui:VisualElement name="MainPanel" class="panel main-panel">
+            <ui:VisualElement class="accent-line" />
+            <ui:Label text="ProyectoFinal_ShaderGraph" class="title" />
+            <ui:Label text="ISLA TROPICAL" class="subtitle" />
+            <ui:Label text="Explora la caleta, el agua y la costa de la isla." class="description" />
+            <ui:Button name="btn-jugar" text="Jugar" class="menu-button primary" />
+            <ui:Button name="btn-opciones" text="Opciones" class="menu-button" />
+            <ui:Button name="btn-salir" text="Salir" class="menu-button ghost" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="OptionsPanel" class="panel options-panel" style="display: none;">
+            <ui:VisualElement class="accent-line" />
+            <ui:Label text="Opciones de Audio" class="panel-header" />
+            <ui:VisualElement class="slider-row">
+                <ui:Label text="Música" class="slider-label" />
+                <ui:Slider name="slider-musica" class="menu-slider" low-value="0" high-value="1" value="0.8" />
+                <ui:Label name="lbl-musica" text="0.80" class="slider-value" />
+            </ui:VisualElement>
+            <ui:VisualElement class="slider-row">
+                <ui:Label text="Sonido" class="slider-label" />
+                <ui:Slider name="slider-sonido" class="menu-slider" low-value="0" high-value="1" value="0.8" />
+                <ui:Label name="lbl-sonido" text="0.80" class="slider-value" />
+            </ui:VisualElement>
+            <ui:Button name="btn-volver" text="Volver" class="menu-button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

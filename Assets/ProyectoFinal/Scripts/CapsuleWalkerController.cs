@@ -18,6 +18,10 @@ public class CapsuleWalkerController : MonoBehaviour
 
     [Header("Agua")]
     public float waterDrag = 0.75f;
+    public float waterSurfaceY = 0.0f;
+    [Tooltip("Altura de la raíz de la cápsula al flotar. Negativo = parte sumergida.")]
+    public float waterFloatDepth = -1.0f;
+    public float waterSinkSpeed = 2.5f;
     public float waterBobAmplitude = 0.04f;
     public float waterBobFrequency = 2.5f;
 
@@ -84,7 +88,7 @@ public class CapsuleWalkerController : MonoBehaviour
     void OnEnable()
     {
         actionMap?.Enable();
-        lookEnableTime = Time.time + 0.2f;
+        lookEnableTime = Time.time + 0.5f;
         LockCursor();
     }
 
@@ -134,22 +138,7 @@ public class CapsuleWalkerController : MonoBehaviour
 
     void UpdateWaterState()
     {
-        if (!controller.isGrounded)
-        {
-            isOnWater = false;
-            return;
-        }
-
-        RaycastHit hit;
-        isOnWater = Physics.Raycast(
-            transform.position + Vector3.up * 0.25f,
-            Vector3.down,
-            out hit,
-            0.6f,
-            ~0,
-            QueryTriggerInteraction.Ignore)
-            && hit.collider != null
-            && hit.collider.gameObject.name == "Water";
+        isOnWater = transform.position.y <= waterSurfaceY + 0.05f;
     }
 
     void UpdateLook()
@@ -160,6 +149,8 @@ public class CapsuleWalkerController : MonoBehaviour
         if (!canLook) return;
 
         Vector2 delta = lookAction.ReadValue<Vector2>();
+        // Ignora el salto brusco que produce el bloqueo del cursor.
+        if (delta.sqrMagnitude > 2500.0f) return;
         delta = Vector2.ClampMagnitude(delta, 100.0f);
         yaw += delta.x * mouseSensitivity;
         pitch -= delta.y * mouseSensitivity;
@@ -181,19 +172,38 @@ public class CapsuleWalkerController : MonoBehaviour
 
         float speed = walkSpeed * (sprintHeld ? sprintMultiplier : 1.0f);
         if (isOnWater)
-            speed *= 1.0f - waterDrag * 0.33f;
+            speed *= 1.0f - waterDrag * 0.5f;
 
-        if (controller.isGrounded && verticalVelocity < 0.0f)
-            verticalVelocity = -2.0f;
+        Vector3 motion = direction * speed * Time.deltaTime;
 
-        if (controller.isGrounded && jumpRequested)
-            verticalVelocity = Mathf.Sqrt(jumpHeight * -2.0f * gravity);
+        if (isOnWater)
+        {
+            // Flotación: la cápsula se hunde parcialmente hasta waterFloatDepth
+            // y se mantiene ahí con un pequeño vaivén visual.
+            float targetY = waterSurfaceY + waterFloatDepth;
+            float deltaY = Mathf.Clamp(
+                targetY - transform.position.y,
+                -waterSinkSpeed * Time.deltaTime,
+                waterSinkSpeed * Time.deltaTime);
 
-        jumpRequested = false;
-        verticalVelocity += gravity * Time.deltaTime;
+            motion += Vector3.up * deltaY;
+            verticalVelocity = 0.0f;
+            jumpRequested = false;
+        }
+        else
+        {
+            if (controller.isGrounded && verticalVelocity < 0.0f)
+                verticalVelocity = -2.0f;
 
-        Vector3 motion = direction * speed + Vector3.up * verticalVelocity;
-        controller.Move(motion * Time.deltaTime);
+            if (controller.isGrounded && jumpRequested)
+                verticalVelocity = Mathf.Sqrt(jumpHeight * -2.0f * gravity);
+
+            jumpRequested = false;
+            verticalVelocity += gravity * Time.deltaTime;
+            motion += Vector3.up * verticalVelocity * Time.deltaTime;
+        }
+
+        controller.Move(motion);
     }
 
     void UpdateVisual()
@@ -255,6 +265,14 @@ public class CapsuleWalkerController : MonoBehaviour
 
         cameraTransform.localPosition = desired;
         cameraTransform.localRotation = Quaternion.LookRotation(target - desired, Vector3.up);
+    }
+
+    public void ResetView(float newYaw, float newPitch)
+    {
+        yaw = newYaw;
+        pitch = Mathf.Clamp(newPitch, minPitch, maxPitch);
+        lookEnableTime = Time.time + 0.5f;
+        UpdateCameraTransform();
     }
 
     void ToggleView()
