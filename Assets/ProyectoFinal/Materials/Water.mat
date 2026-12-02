@@ -77,8 +77,8 @@ Material:
         a: 1}
     - Color_63e5a7f248c042d4ae9871d164c0ffe2: {r: 0.45, g: 0.75, b: 0.95, a: 1}
     - Color_77ad9ab0f11147e2a0ed59f7d77fe465: {r: 0.95, g: 0.97999996, b: 1, a: 1}
-    - Vector2_0686794ccb5445d4b9e0777d8fbc09f0: {r: 0.2, g: 0.2, b: 0, a: 0}
+    - Vector2_0686794ccb5445d4b9e0777d8fbc09f0: {r: 0.3, g: 0.3, b: 0, a: 0}
     - Vector2_85dd0e7aa0e045eabc35193ac974a6e9: {r: 260, g: 350, b: 0, a: 0}
-    - Vector2_c635cc1e0e6f4cd699216dfd20c52035: {r: -0.1, g: 0.1, b: 0, a: 0}
+    - Vector2_c635cc1e0e6f4cd699216dfd20c52035: {r: -0.2, g: 0.2, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

@@ -277,9 +277,6 @@
             "m_Id": "14d477c657424b078d7a8cce23790ef7"
         },
         {
-            "m_Id": "5b5af7ab14bc4182ade1c8de2d2e77bc"
-        },
-        {
             "m_Id": "280230b0d4604ed591a892b2eb46b85c"
         }
     ],
@@ -1615,9 +1612,6 @@
                 "m_Id": "14d477c657424b078d7a8cce23790ef7"
             },
             {
-                "m_Id": "5b5af7ab14bc4182ade1c8de2d2e77bc"
-            },
-            {
                 "m_Id": "280230b0d4604ed591a892b2eb46b85c"
             }
         ]
@@ -2126,22 +2120,6 @@
 
 {
     "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
-    "m_ObjectId": "11aaadfe1f664f8e9c1f51e843f19f65",
-    "m_Id": 0,
-    "m_DisplayName": "Alpha",
-    "m_SlotType": 0,
-    "m_Hidden": false,
-    "m_ShaderOutputName": "Alpha",
-    "m_StageCapability": 2,
-    "m_Value": 1.0,
-    "m_DefaultValue": 1.0,
-    "m_Labels": [],
-    "m_LiteralMode": false
-}
-
-{
-    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.DynamicValueMaterialSlot",
     "m_ObjectId": "137babcee849d68f9915dd50a42e5661",
     "m_Id": 1,
@@ -2246,8 +2224,8 @@
     "m_ObjectId": "161c0b9db19d4066976183a6df387494",
     "m_Title": "Worldspace Normals",
     "m_Position": {
-        "x": -2412.0,
-        "y": 178.0
+        "x": -2411.999755859375,
+        "y": 177.99996948242188
     }
 }
 
@@ -2545,7 +2523,7 @@
     "m_Title": "Grass Mask",
     "m_Position": {
         "x": -1560.0,
-        "y": -1095.0
+        "y": -1094.9998779296875
     }
 }
 
@@ -2762,8 +2740,8 @@
     "m_ObjectId": "23f39d5d67da4a73b6ec5ab13ee79d5e",
     "m_Title": "Normal",
     "m_Position": {
-        "x": 599.0,
-        "y": -667.0
+        "x": 599.00048828125,
+        "y": -666.999755859375
     }
 }
 
@@ -3402,10 +3380,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -317.9997863769531,
-            "y": -1747.0001220703125,
-            "width": 121.0,
-            "height": 77.0
+            "x": -368.00006103515627,
+            "y": -1704.0001220703125,
+            "width": 151.0000457763672,
+            "height": 34.0001220703125
         }
     },
     "m_Slots": [
@@ -3969,9 +3947,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -2257.000244140625,
-            "y": -892.0000610351563,
-            "width": 188.0,
+            "x": -2256.999755859375,
+            "y": -889.0,
+            "width": 183.0,
             "height": 34.0
         }
     },
@@ -4053,9 +4031,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1140.0,
-            "y": -715.0,
-            "width": 142.0,
+            "x": -1210.9998779296875,
+            "y": -773.0,
+            "width": 138.0,
             "height": 34.0
         }
     },
@@ -4319,7 +4297,7 @@
     "m_ObjectId": "4b852588ab5b4b94bfad90359b0ed366",
     "m_Title": "Grass UV",
     "m_Position": {
-        "x": -791.0,
+        "x": -790.9995727539063,
         "y": -2155.0
     }
 }
@@ -4330,8 +4308,8 @@
     "m_ObjectId": "4bb3bbe34f984a78b891ab379d04f00d",
     "m_Title": "Rock Smoothness",
     "m_Position": {
-        "x": -1017.0,
-        "y": 379.0
+        "x": -1017.0000610351563,
+        "y": 379.0000305175781
     }
 }
 
@@ -4366,8 +4344,8 @@
     "m_ObjectId": "4cd4745768224cbb940a2075e7916170",
     "m_Title": "Albedo",
     "m_Position": {
-        "x": 615.0,
-        "y": -1047.0
+        "x": 615.0004272460938,
+        "y": -1046.9998779296875
     }
 }
 
@@ -4991,40 +4969,6 @@
 
 {
     "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.BlockNode",
-    "m_ObjectId": "5b5af7ab14bc4182ade1c8de2d2e77bc",
-    "m_Group": {
-        "m_Id": ""
-    },
-    "m_Name": "SurfaceDescription.Alpha",
-    "m_DrawState": {
-        "m_Expanded": true,
-        "m_Position": {
-            "serializedVersion": "2",
-            "x": 0.0,
-            "y": 0.0,
-            "width": 0.0,
-            "height": 0.0
-        }
-    },
-    "m_Slots": [
-        {
-            "m_Id": "11aaadfe1f664f8e9c1f51e843f19f65"
-        }
-    ],
-    "synonyms": [],
-    "m_Precision": 0,
-    "m_PreviewExpanded": true,
-    "m_DismissedVersion": 0,
-    "m_PreviewMode": 0,
-    "m_CustomColors": {
-        "m_SerializableColors": []
-    },
-    "m_SerializedDescriptor": "SurfaceDescription.Alpha"
-}
-
-{
-    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.SubtractNode",
     "m_ObjectId": "5b91cf187d0ac0819bc5460aa8e612a3",
     "m_Group": {
@@ -5227,8 +5171,8 @@
     "m_ObjectId": "604ffc9e016e4bd68894c5b6dd2c2f17",
     "m_Title": "Wetness Mask",
     "m_Position": {
-        "x": -1039.0,
-        "y": -333.0
+        "x": -1039.0001220703125,
+        "y": -333.0000305175781
     }
 }
 
@@ -5845,8 +5789,8 @@
     "m_ObjectId": "70ea5f8330c84e69b550f8ce21caf4f7",
     "m_Title": "Occlusion",
     "m_Position": {
-        "x": 901.0,
-        "y": 103.0
+        "x": 901.00048828125,
+        "y": 102.9999771118164
     }
 }
 
@@ -6571,9 +6515,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1114.0001220703125,
-            "y": -556.0000610351563,
-            "width": 157.0,
+            "x": -1073.0,
+            "y": -579.0,
+            "width": 152.0,
             "height": 142.0
         }
     },
@@ -6613,10 +6557,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -272.99993896484377,
+            "x": -272.9999694824219,
             "y": -727.9999389648438,
-            "width": 134.0,
-            "height": 94.0
+            "width": 128.00001525878907,
+            "height": 93.99993896484375
         }
     },
     "m_Slots": [
@@ -6967,8 +6911,8 @@
     "m_ObjectId": "8b93751d77c74231b62e2c3476c6212a",
     "m_Title": "Smoothness",
     "m_Position": {
-        "x": 586.0,
-        "y": -280.0
+        "x": 586.00048828125,
+        "y": -280.0000305175781
     }
 }
 
@@ -7756,9 +7700,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 12.000067710876465,
-            "y": 511.9999694824219,
-            "width": 208.0,
+            "x": 57.000118255615237,
+            "y": 510.00006103515627,
+            "width": 207.99996948242188,
             "height": 278.0
         }
     },
@@ -7788,8 +7732,8 @@
     "m_ObjectId": "9f0934f373fb4b19987d98ce3374c8e7",
     "m_Title": "Grass Normal",
     "m_Position": {
-        "x": -343.0,
-        "y": -1807.0
+        "x": -393.0000305175781,
+        "y": -1807.0001220703125
     }
 }
 
@@ -8256,10 +8200,10 @@
         "m_Expanded": false,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -331.0,
-            "y": -53.0,
-            "width": 208.0,
-            "height": 278.0
+            "x": -339.0,
+            "y": -47.9999885559082,
+            "width": 208.00003051757813,
+            "height": 278.00006103515627
         }
     },
     "m_Slots": [
@@ -8600,8 +8544,8 @@
     "m_ObjectId": "b1f8d7e773f9402c8399ba1d309896c2",
     "m_Title": "Detail Rock Normal",
     "m_Position": {
-        "x": -1593.0,
-        "y": 1749.0
+        "x": -1592.999755859375,
+        "y": 1749.000244140625
     }
 }
 
@@ -9309,8 +9253,8 @@
     "m_ObjectId": "cc2d97f1c48a4c3fb4b77baa31aa0a03",
     "m_Title": "Grass Albedo",
     "m_Position": {
-        "x": -358.0,
-        "y": -2159.0
+        "x": -357.99951171875,
+        "y": -2159.000244140625
     }
 }
 
@@ -9619,8 +9563,8 @@
     "m_ObjectId": "d3e69342df974d53bfda2b47078242a9",
     "m_Title": "Rock Ocllusion",
     "m_Position": {
-        "x": 74.0,
-        "y": 1645.0
+        "x": 74.00048828125,
+        "y": 1644.999755859375
     }
 }
 
@@ -10232,8 +10176,8 @@
     "m_ObjectId": "e3feb45bfd0d4921a626727126e35537",
     "m_Title": "Rock Albedo",
     "m_Position": {
-        "x": -2282.0,
-        "y": -951.0
+        "x": -2281.999755859375,
+        "y": -948.0
     }
 }
 
@@ -10362,8 +10306,8 @@
     "m_ObjectId": "e661c7ac06e7412297e3ece459e81161",
     "m_Title": "Rock Normal",
     "m_Position": {
-        "x": -1219.0,
-        "y": 841.0
+        "x": -1218.999755859375,
+        "y": 840.999755859375
     }
 }
 
@@ -10806,10 +10750,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 780.0,
-            "y": -927.0,
-            "width": 129.0,
-            "height": 117.99999237060547
+            "x": 789.0001220703125,
+            "y": -936.0000610351563,
+            "width": 129.99993896484376,
+            "height": 118.0
         }
     },
     "m_Slots": [
@@ -11034,9 +10978,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -471.9999694824219,
-            "y": -661.0000610351563,
-            "width": 157.0,
+            "x": -471.99993896484377,
+            "y": -662.0,
+            "width": 152.00006103515626,
             "height": 142.0
         }
     },
@@ -11456,9 +11400,9 @@
         "m_Expanded": false,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -985.0,
-            "y": -753.0000610351563,
-            "width": 132.0,
+            "x": -1014.0000610351563,
+            "y": -756.0000610351563,
+            "width": 126.0,
             "height": 94.0
         }
     },

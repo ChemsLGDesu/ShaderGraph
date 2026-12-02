@@ -1336,9 +1336,9 @@
         "m_Expanded": false,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -502.0,
-            "y": -1363.0,
-            "width": 114.0,
+            "x": -753.0000610351563,
+            "y": -1327.0,
+            "width": 119.0,
             "height": 101.0
         }
     },
@@ -1623,10 +1623,10 @@
         "m_Expanded": false,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -665.0,
-            "y": -1300.0,
-            "width": 131.0,
-            "height": 118.0
+            "x": -916.0000610351563,
+            "y": -1264.0,
+            "width": 130.00006103515626,
+            "height": 94.0
         }
     },
     "m_Slots": [
@@ -1991,8 +1991,8 @@
     "m_ObjectId": "2af2ab61d6a341cd8895b094975b33b1",
     "m_Title": "Wind Direction",
     "m_Position": {
-        "x": -825.0,
-        "y": -1422.0
+        "x": -1087.0,
+        "y": -1386.0
     }
 }
 
@@ -2085,10 +2085,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -403.0000305175781,
-            "y": -1216.0,
-            "width": 135.0,
-            "height": 117.99999237060547
+            "x": -654.0,
+            "y": -1180.0,
+            "width": 134.99993896484376,
+            "height": 118.0
         }
     },
     "m_Slots": [
@@ -2508,10 +2508,10 @@
         "m_Expanded": false,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 239.99996948242188,
-            "y": -1153.0,
-            "width": 129.0,
-            "height": 94.0
+            "x": 251.99996948242188,
+            "y": -1147.0,
+            "width": 129.99993896484376,
+            "height": 93.0001220703125
         }
     },
     "m_Slots": [
@@ -2707,8 +2707,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1118.0,
-            "y": -679.0,
+            "x": -1163.0,
+            "y": -601.0,
             "width": 132.0,
             "height": 34.0
         }
@@ -2956,9 +2956,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -364.00006103515627,
-            "y": -1347.0,
-            "width": 129.0,
+            "x": -615.0,
+            "y": -1310.9998779296875,
+            "width": 125.99990844726563,
             "height": 118.0
         }
     },
@@ -4594,10 +4594,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -800.0,
-            "y": -1338.0,
-            "width": 100.0,
-            "height": 101.0
+            "x": -1062.0,
+            "y": -1304.0,
+            "width": 152.99993896484376,
+            "height": 173.0
         }
     },
     "m_Slots": [
@@ -5264,9 +5264,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -200.99998474121095,
-            "y": -1275.0,
-            "width": 129.0,
+            "x": -452.0000915527344,
+            "y": -1239.0,
+            "width": 126.00003051757813,
             "height": 118.0
         }
     },
@@ -6217,9 +6217,9 @@
         "m_Expanded": false,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 93.0,
-            "y": -1345.0,
-            "width": 133.0,
+            "x": -158.0000457763672,
+            "y": -1309.0,
+            "width": 127.99991607666016,
             "height": 94.0
         }
     },
@@ -6722,10 +6722,10 @@
         "m_Expanded": false,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -511.0000305175781,
-            "y": -1135.0,
-            "width": 80.0,
-            "height": 77.0
+            "x": -762.0000610351563,
+            "y": -1099.0,
+            "width": 79.0,
+            "height": 77.00006103515625
         }
     },
     "m_Slots": [
@@ -6863,10 +6863,10 @@
         "m_Expanded": false,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 94.99996185302735,
-            "y": -1224.0,
-            "width": 124.00000762939453,
-            "height": 118.0
+            "x": 107.00000762939453,
+            "y": -1218.0,
+            "width": 124.99991607666016,
+            "height": 117.0
         }
     },
     "m_Slots": [
@@ -6914,9 +6914,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -63.999969482421878,
-            "y": -1251.0,
-            "width": 130.0,
+            "x": -315.00006103515627,
+            "y": -1215.0,
+            "width": 127.99993896484375,
             "height": 94.0
         }
     },
